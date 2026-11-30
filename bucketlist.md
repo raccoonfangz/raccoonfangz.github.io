@@ -23,7 +23,7 @@ permalink: /bucketlist/
 [ ] Move out \
 [ ] Finish high school \
 [ ] Get a driving licence \
-[ ] Invest money in stocks \
+[x] ~~Invest money in stocks~~ \
 [x] ~~Win a medal~~ \
 [x] ~~Try a new sport~~ 
 
@@ -35,7 +35,7 @@ permalink: /bucketlist/
 [ ] See all animals that I want 
 
 [ ] Procyon Lotor              
-[ ] Vulpes vulpes \
+[x] ~~Vulpes vulpes~~ \
 [ ] Vulpes lagopus  \
 [ ] Vulpes zerda     \
 [x] ~~Canis lupus~~ \
@@ -47,7 +47,7 @@ permalink: /bucketlist/
 
 ___
 
-Last updated: 25.10.2026
+Last updated: 30.11.2026
 
 
 
