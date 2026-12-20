@@ -1,5 +1,3 @@
-2026-12-18-shadow-of-past-self.md
-
 ---
 layout: post
 title: Shadow of my past self
