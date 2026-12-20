@@ -31,5 +31,5 @@ Sometimes waiting is progress. <br>
 
 <hr>
 <p align="center">
-Enjoyed the article? Subscribe to my [**RSS feed**](/feed/rss.xml⁠) :D
+Enjoyed the article? Subscribe to my [**RSS feed**](/feed/rss.xml⁠)
 </p>
